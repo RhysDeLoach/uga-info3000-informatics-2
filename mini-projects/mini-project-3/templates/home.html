@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webpage</title>
+</head>
+<body>
+    <header>
+        <h2>
+            INFO3000 Mini Project 3: Deployed Classification Model
+        </h2>
+    </header>
+
+    <form action="/Prediction" method="post">
+        <label for="testValue">Test Value:</label>
+        <input type="number" name="testValue" step="any" placeholder="Enter Value" required>
+        <br>
+        <label for="group">Group:</label>
+        <select name="group">
+            <option value = 'A'> A </option>
+            <option value = 'B'> B </option>
+            <option value = 'C'> C </option>
+        </select>
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <br><br>
+    <h3>Prediction: {{prediction}}</h3>
+
+    <footer>
+        <br>
+        <h6>Web Application</h6>
+    </footer>
+</body>
+</html>

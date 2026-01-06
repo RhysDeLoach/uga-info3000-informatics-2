@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webpage</title>
+</head>
+<body>
+    <header>
+        <h2>
+            INFO3000 Course: Centigrade / Fahrenheit Converter
+        </h2>
+    </header>
+
+    <form action="/Prediction" method="post">
+        <label for="tempValue">Temperature:</label>
+        <input type="number" name="tempValue" id="" placeholder="Enter Value">
+        <br>
+        <label for="unit">Unit:</label>
+        <select name="unit">
+            <option value = 'Centigrade'> Centigrade </option>
+            <option value = 'Fahrenheit'> Fahrenheit </option>
+        </select>
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <br><br>
+    <h3>Prediction: {{prediction}}</h3>
+
+    <footer>
+        <br>
+        <h6>Web Application</h6>
+    </footer>
+
+    <div style="text-align: center;">
+        <img src="static/images/tempMeme.jpeg" alt="Centered image">
+      </div>
+</body>
+</html>
